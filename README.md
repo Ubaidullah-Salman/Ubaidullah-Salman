@@ -1,21 +1,34 @@
 # Hey, I'm Ubaidullah Salman 👋
 
-DevOps & Cloud Engineer in progress — Data Science student at UET Lahore 
-Building real infrastructure, not just following tutorials.
+Data Science student at UET Lahore with a strong interest in DevOps, Cloud Computing, and Infrastructure Automation. I enjoy building production-style cloud projects on AWS using Infrastructure as Code, CI/CD, and modern DevOps tools.
 
-## What I Built
-- Cloud infrastructure on AWS using Terraform (VPC, EC2, ALB, S3)
+## 🚀 What I Built
+
+- AWS infrastructure using Terraform (VPC, EC2, ALB, IAM, S3)
 - CI/CD pipelines with Jenkins and GitHub Actions
+- Containerized applications with Docker
 - Serverless applications using Lambda, API Gateway, and DynamoDB
+- Linux server administration and automation
 
-## Current Stack
-AWS · Terraform · Docker · Jenkins · GitHub Actions · Linux · Python
+## 🛠 Tech Stack
 
-## Certifications
-KodeKloud — Kubernetes | Jenkins | Ansible | 100 Days of DevOps (AWS)
+AWS • Terraform • Docker • Jenkins • GitHub Actions • Linux • Python • Git
 
-## Projects
-All DevOps work lives in the 📁 **Cloud-Projects** repo — start there.
+## 📜 Certifications
 
-## Connect
-[LinkedIn](https://linkedin.com/in/ubaidullah-salman) · Based in Lahore, Pakistan
+**KodeKloud**
+- Kubernetes
+- Jenkins
+- Ansible
+- 100 Days of DevOps (AWS)
+
+## 📂 Featured Repository
+
+### Cloud-Projects
+
+A collection of hands-on DevOps and AWS projects covering Infrastructure as Code, CI/CD pipelines, Docker, Kubernetes, and cloud automation.
+
+## 🌐 Connect
+
+- LinkedIn: linkedin.com/in/ubaidullah-salman
+- 📍 Lahore, Pakistan
